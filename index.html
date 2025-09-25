@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SLUview</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+        <h1>SLUview</h1>
+        <p class="tag">Find places, read reviews</p>
+        </header>
+        <main class="grid clearfix">
+            <aside class="colA card">
+                <h2>Filters</h2>
+                <label class="filter">
+                Category
+                <select>
+                    <option>All</option>
+                    <option>Italian</option>
+                    <option>Pizza</option>
+                </select>
+                </label>
+
+                <label class="filter">
+                Price
+                <select>
+                    <option>Any</option>
+                    <option>$</option>
+                    <option>$$</option>
+                    <option>$$$</option>
+                </select>
+                </label>
+
+                <label class="filter">
+                Rating
+                <select>
+                    <option>All</option>
+                    <option>≥ 3.0</option>
+                    <option>≥ 4.0</option>
+                    <option>≥ 4.5</option>
+                </select>
+                </label>
+            
+            </aside>
+
+
+            <section class="colB">
+                <div class="card business">
+                    <h3>Monteverde Restaurant & Pastificio</h3>
+                    <p class="meta">Italian • Chicago, IL • $$–$$$ • ★ 4.7</p>
+                    <p class="blurb">Handmade pasta, buzzy vibe, chef-driven menu.</p>
+                </div>
+
+                <div class="card business">
+                    <h3>Placeholder Bistro</h3>
+                    <p class="meta">Italian • St. Louis, MO • $$ • ★ 4.4</p>
+                    <p class="blurb">Neighborhood favorite with seasonal plates.</p>
+                </div>
+
+                <div class="card business">
+                    <h3>Trattoria Sample</h3>
+                    <p class="meta">Italian • Nashville, TN • $$ • ★ 4.5</p>
+                    <p class="blurb">Rustic classics and a serious tiramisu.</p>
+                </div>
+            </section>
+
+
+            <section class="colC">
+                <h2 class="sectionTitle">Latest Reviews</h2>
+                <div id="reviews" class="list">
+                    <p class="hint">Loading reviews from <code>trip_advisor.csv</code>…</p>
+                </div>
+                <noscript>
+                    <p class="warn">JavaScript is required to load reviews dynamically. Enable JS or render static reviews.</p>
+                </noscript>
+            </section>
+        </main>
+
+
+        <footer class="sitefoot">
+            <small>Built for CSCI‑4360/5360 • SLUview</small>
+        </footer>
+
+
+        <script src="app.js"></script>
+    </body>
+</html>
